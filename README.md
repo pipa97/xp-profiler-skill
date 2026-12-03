@@ -2,7 +2,7 @@
 
 提炼角色的核心 XP，生成专属于你的角色 XP 卡。
 
-这个 Skill 大多数时候只是给你提供一个创造角色的思路方向，可以多跟 Agent 聊一聊，让 Gemini 和你一起发动头脑风暴。
+这个 Skill 大多数时候只是给你提供一个创造角色的思路方向，可以多跟 Agent 聊一聊，让 Gemini 和你一起发动鬼脑。
 
 - **测试模型**：Gemini 4 Neon / Gemini 4 Hydrogen
 
