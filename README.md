@@ -24,7 +24,7 @@ xp-profiler/
 ### 方式二：通过 `skills` CLI 安装
 
 ```bash
-npx skills add <your-github-username>/xp-profiler
+npx skills add pipa97/xp-profiler-skill
 ```
 
 ### 方式三：手动安装到本地
